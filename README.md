@@ -1,10 +1,9 @@
 # DigiMic platform website
 
-This repository owns the DigiMic organisation website and is the designated
-future platform landing page for `digimic.org`. It is currently published at
-[digimicorg.github.io](https://digimicorg.github.io), while the DigiMicPy
-documentation owns the `digimic.org` custom domain. Package documentation
-remains owned and built by each package repository.
+This repository is the DigiMic organisation website source and the platform
+landing page for `digimic.org`. Package documentation remains owned and built
+by each package repository, with DigiMicPy published at
+[digimic.org/DigiMicPy/](https://digimic.org/DigiMicPy/).
 
 This repository is the source of truth for platform-wide content: the project
 vision, shared scientific workflows, implementation comparisons, roadmap,
@@ -35,20 +34,16 @@ the same Jekyll build without deploying.
 
 Current public routing is:
 
-- platform site: `https://digimicorg.github.io/`;
-- DigiMicPy documentation: `https://digimic.org/`.
+- platform site: `https://digimic.org/`;
+- DigiMicPy documentation: `https://digimic.org/DigiMicPy/`.
 
 The `digimicpy_docs_url` setting in `_config.yml` is the canonical package-docs
-base URL used by this site. Update it only when the Pages domain transfer is
-complete.
+base URL used by this site. The custom domain is assigned to this repository's
+GitHub Pages deployment, while DigiMicPy is published beneath `/DigiMicPy/`.
 
-The custom-domain transfer is an administrative operation:
-
-1. Remove `digimic.org` as the custom domain of the `DigiMicPy` Pages site.
-2. In this repository, set **Settings → Pages → Source** to **GitHub Actions**.
-3. Set this repository's Pages custom domain to `digimic.org` and enforce HTTPS.
-4. Verify that `digimic.org` serves this gateway and that the package site is
-   inherited at `digimic.org/DigiMicPy/`.
+After deployment, verify that `digimic.org` serves this gateway and that
+`digimic.org/DigiMicPy/` serves the package documentation with working assets,
+canonical links, and HTTPS.
 
 GitHub ignores a source-tree `CNAME` when deployment uses a custom Actions
 workflow, so the domain must be set in the repository's Pages settings.
