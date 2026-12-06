@@ -10,6 +10,12 @@ process carbon. It connects mechanistic models of microbial metabolism with
 community dynamics and, ultimately, observations from laboratory and natural
 ecosystems.
 
+Microbial communities help ferment food, digest plant material and cycle
+carbon and nutrients. These functions depend on the resources and organisms
+present. When a useful strain enters a new setting, the original function may
+disappear if its resources or partners change. Assessing persistence and effects
+on other organisms under the intended use is a separate question.
+
 ## Why model resources?
 
 Microbes do not interact in isolation. They consume shared resources, retain
