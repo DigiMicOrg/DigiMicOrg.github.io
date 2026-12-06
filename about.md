@@ -107,11 +107,20 @@ examples, datasets, or feature requests motivated by concrete research
 questions. The project will keep implemented capabilities and research
 directions clearly distinguished as the framework develops.
 
-## About the DigiMic mark
+<h2 id="about-the-logo">About the logo</h2>
 
-The open ring represents a microbial community exchanging matter and signals
-with its surroundings. The arrows show inputs and outputs. The three
-microbes represent diversity within the community, and the smaller shapes
-represent metabolites and signals exchanged within it.
-
-[Approved SVG]({{ '/assets/figures/identity/digimic-logo.svg' | relative_url }})
+<div class="logo-overview">
+  <img src="{{ '/assets/figures/identity/digimic-logo-light.svg' | relative_url }}"
+       alt="DigiMic logo with three microbes inside an open ring"
+       width="104" height="104" loading="lazy">
+  <div>
+    <p>The open ring represents a microbial community exchanging matter and
+      signals with its surroundings. The arrows show inputs and outputs. Inside
+      the ring, the three microbes represent diversity, and the smaller shapes
+      represent metabolites and signals.
+      The design reflects a central idea in DigiMic. Microbes change their
+      environment, and those changes shape how the community develops.</p>
+    <p><a href="{{ '/assets/figures/identity/digimic-logo.svg' | relative_url }}"
+          download>Download the DigiMic logo (SVG)</a></p>
+  </div>
+</div>

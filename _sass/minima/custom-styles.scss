@@ -352,6 +352,20 @@ input:focus-visible {
   padding: 1.5rem;
 }
 
+#about-the-logo {
+  scroll-margin-top: 1rem;
+}
+
+.logo-overview {
+  align-items: flex-start;
+  display: flex;
+  gap: 1rem;
+}
+
+.logo-overview img {
+  flex-shrink: 0;
+}
+
 .footer-brand {
   color: var(--digimic-ink);
   font-size: 1.15rem;
@@ -387,5 +401,9 @@ input:focus-visible {
 
   .hero h1 {
     letter-spacing: -.04em;
+  }
+
+  .logo-overview {
+    flex-direction: column;
   }
 }
