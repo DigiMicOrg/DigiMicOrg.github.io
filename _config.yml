@@ -1,8 +1,8 @@
 title: DigiMic
 tagline: The Digital Microbiome Platform
-url: https://digimicorg.github.io
+url: https://digimic.org
 baseurl: ""
-digimicpy_docs_url: https://digimic.org
+digimicpy_docs_url: https://digimic.org/DigiMicPy
 lang: en-GB
 timezone: Europe/London
 repository: DigiMicOrg/DigiMicOrg.github.io
