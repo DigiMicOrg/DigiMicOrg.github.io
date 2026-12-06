@@ -41,13 +41,15 @@ The long-term DigiMic workflow connects three layers:
 2. **Microbiome modelling:** use those parameters in consumer-resource models to predict changes in community composition, resource chemistry, and carbon processing under different environmental conditions.
 3. **Data and validation:** compare predictions with laboratory experiments and observations from real microbial communities, then use discrepancies to refine model assumptions and parameterisation.
 
-The modelling layer is available today. Current simulations use synthetic
-parameter generators or parameters supplied by the researcher. TPCP is being
-developed as a separate, general parameterisation package to translate
-genome-scale metabolic models (GEMs) and supporting biological or environmental
-information into consumer-resource model parameters usable by either DigiMicPy
-or DigiMic.jl. Temperature-aware parameterisation is a key application within
-that broader GEM-to-CRM bridge, rather than its sole purpose.
+The modelling packages accept synthetic or researcher-supplied parameters.
+The GEM-CRM research workflow links genome-derived traits to simulated genus
+abundances. Its within-sample calibration uses observed abundances to infer
+resource supply. Tests on untouched communities address a separate prediction
+question. [GEM-CRM workflow and evaluation](https://github.com/DigiMicOrg/GEM-CRM).
+
+AI4DigiMic is developing measurement and hybrid prediction of microbial
+carbon-use efficiency. AI4DigiMic-GEM is a separate submitted proposal to
+improve the metabolic reconstructions used in community predictions.
 
 ## What is available today?
 
@@ -62,9 +64,9 @@ The tested Python package supports:
 - simulation of consumer and resource trajectories;
 - configurable uptake, leakage, mortality, resource supply, and loss.
 
-Fixed-temperature scaling and conservative spatial coupling are under active
-integration. Package documentation records which capabilities are present in
-the version or branch being used.
+The package also supports fixed-temperature scaling and conservative transport
+between patches with different communities. Package documentation records
+which capabilities are present in the version or branch being used.
 
 The platform documentation defines shared workflows for community coalescence,
 carbon-use efficiency, resource-flux summaries, effective generalised
