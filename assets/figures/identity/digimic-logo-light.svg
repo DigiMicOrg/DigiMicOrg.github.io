@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">DigiMic logo</title>
+  <rect width="512" height="512" rx="40" fill="#fff"/>
+  <svg x="24" y="24" width="464" height="464" viewBox="0 0 479.18213 479.13834"><g fill="none" stroke="#0d2238" stroke-width="13" stroke-linecap="round" transform="matrix(1.0767973,0,0,1.0767973,-29.608264,-29.630163)">
+    <path d="M 56.69,346.38 A 216,216 0 0 1 378.48,76.37" />
+    <path d="M 443.31,153.62 A 216,216 0 0 1 121.52,423.63" />
+  </g>
+  <g fill="#0d2238" transform="matrix(-1.0767973,0,0,-1.0767973,528.17273,485.68195)">
+    <polygon points="452.23,116.86 416.24,73.96 396.69,126.91 " transform="translate(18.573598,-18.573598)" />
+    <polygon points="119.76,393.94 65.77,404.6 83.76,351.04 " />
+  </g>
+  <g fill="#0d2238" transform="translate(-10.408931,-10.43083)">
+    <circle cx="233.33" cy="155.46001" r="16.5" />
+    <polygon points="165.15,323.02 161.01,307.57 172.32,296.26 187.77,300.4 191.91,315.85 180.6,327.16 " />
+    <rect x="328.20999" y="270.82999" width="24" height="24" transform="rotate(56,340.21,282.83)" />
+  </g>
+  <g transform="rotate(-42,367.33878,-379.62425)">
+    <rect x="-35" y="-77" width="70" height="154" rx="35" ry="35" fill="#151a42" />
+    <path d="m 0,-76 c -11,-22 12,-40 -2,-62" fill="none" stroke="#151a42" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(14,-724.70617,527.76512)">
+    <rect x="-35" y="-77" width="70" height="154" rx="35" ry="35" fill="#4e6e58" />
+    <path d="m 0,76 c 11,22 -12,40 2,62" fill="none" stroke="#4e6e58" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(68,-149.12308,385.58875)">
+    <rect x="-35" y="-77" width="70" height="154" rx="35" ry="35" fill="#d8933c" />
+    <path d="m 0,-76 c 11,-22 -12,-40 2,-62" fill="none" stroke="#d8933c" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+</svg>
+</svg>
