@@ -1,6 +1,6 @@
 # DigiMic platform website
 
-<img src="assets/figures/identity/digimic-logo-light.svg" alt="DigiMic logo" width="56">
+<img src="assets/figures/identity/digimic-logo.svg" alt="DigiMic logo" width="56">
 
 This repository is the DigiMic organisation website source and the platform
 landing page for `digimic.org`. Package documentation remains owned and built

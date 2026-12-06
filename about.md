@@ -110,7 +110,7 @@ directions clearly distinguished as the framework develops.
 <h2 id="about-the-logo">About the logo</h2>
 
 <div class="logo-overview">
-  <img src="{{ '/assets/figures/identity/digimic-logo-light.svg' | relative_url }}"
+  <img src="{{ '/assets/figures/identity/digimic-logo.svg' | relative_url }}"
        alt="DigiMic logo with three microbes inside an open ring"
        width="104" height="104" loading="lazy">
   <div>
