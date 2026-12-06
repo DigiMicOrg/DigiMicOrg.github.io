@@ -67,7 +67,7 @@ package_contributors:
         github: https://github.com/MustriM95
 
   - name: TPCP
-    description: Incoming GEM-based CRM parameterisation package; repository migration is pending.
+    description: Research on GEM-based CRM parameterisation, including temperature-aware traits.
     contributors:
       - name: Zhongbin Hu
         handle: "@Lakezh"

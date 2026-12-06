@@ -76,8 +76,7 @@ linked histories remain the complete source of truth.
 <section class="contributor-note" aria-labelledby="contributors-heading">
   <h2 id="contributors-heading">Open collaboration</h2>
   <p>Contributor listings are snapshots, while repository histories preserve
-  complete authorship and credit as the project grows. TPCP will gain its own
-  canonical history when its source repository is migrated into DigiMicOrg.</p>
+  complete authorship and credit as the project grows.</p>
   <ul>
     <li><a href="https://github.com/DigiMicOrg/DigiMicPy/graphs/contributors">DigiMicPy contributors</a></li>
     <li><a href="https://github.com/DigiMicOrg/DigiMic/graphs/contributors">DigiMic.jl contributors</a></li>

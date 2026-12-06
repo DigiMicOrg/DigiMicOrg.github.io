@@ -7,9 +7,10 @@ description: The authoritative gateway to DigiMic packages, shared scientific wo
 <section class="hero" aria-labelledby="hero-title">
   <p class="eyebrow">The Digital Microbiome Platform</p>
   <h1 id="hero-title">Open tools and shared workflows for predictive microbiome science</h1>
-  <p class="hero-lead">DigiMic is the authoritative gateway to microbial
-  modelling packages, implementation-independent scientific workflows,
-  training materials, and project support.</p>
+  <p class="hero-lead">DigiMic connects microbial metabolism, ecological
+  dynamics and experiments to understand, predict and design community
+  function. We study community assembly, carbon use and environmental
+  responses, with agriculture as a major current application.</p>
   <div class="action-row">
     <a class="button button-primary" href="{{ '/resources/' | relative_url }}">Choose a package</a>
     <a class="button button-secondary" href="{{ '/workflows/' | relative_url }}">Explore workflows</a>
@@ -19,9 +20,9 @@ description: The authoritative gateway to DigiMic packages, shared scientific wo
 <section class="section-block" aria-labelledby="packages-heading">
   <p class="eyebrow">Packages and tools</p>
   <h2 id="packages-heading">From biological parameterisation to community simulation</h2>
-  <p class="section-intro">Choose a modelling implementation, or follow the
-  emerging GEM-based parameterisation layer that will supply biologically
-  grounded consumer-resource model parameters to either language.</p>
+  <p class="section-intro">Choose a consumer-resource modelling package or
+  explore the research workflow linking genome-derived traits to community
+  simulations.</p>
 
   <div class="gateway-grid">
     <article class="gateway-card gateway-card-featured">
@@ -46,17 +47,12 @@ description: The authoritative gateway to DigiMic packages, shared scientific wo
     </article>
 
     <article class="gateway-card gateway-card-wide parameterisation-card">
-      <span class="status-pill">Incoming package · GEM → CRM</span>
-      <h3>TPCP: GEM-based CRM parameterisation</h3>
-      <p>TPCP is being developed as a general parameterisation package that
-      translates genome-scale metabolic models (GEMs) and supporting biological
-      or environmental information into parameters for consumer-resource models
-      (CRMs). Its outputs are intended for use with either DigiMicPy or
-      DigiMic.jl.</p>
-      <p>Temperature-aware growth and metabolic responses are a key use case,
-      alongside parameterisation of resource uptake, secretion and leakage,
-      biomass production, maintenance, and medium constraints.</p>
-      <a class="text-link" href="{{ '/resources/' | relative_url }}#tpcp">TPCP migration status <span aria-hidden="true">→</span></a>
+      <span class="status-pill">Research workflow</span>
+      <h3>GEM-CRM</h3>
+      <p>Use 16S data or preprocessed ASV tables to connect genome-derived
+      metabolic traits with simulated genus abundances. The calibrated example
+      uses observed abundances to infer resource supply.</p>
+      <a class="text-link" href="https://github.com/DigiMicOrg/GEM-CRM">Workflow and evaluation <span aria-hidden="true">↗</span></a>
     </article>
   </div>
 </section>

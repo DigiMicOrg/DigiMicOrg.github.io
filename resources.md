@@ -34,20 +34,22 @@ repository that owns each implementation.
     </div>
   </article>
 
-  <article class="gateway-card gateway-card-wide parameterisation-card" id="tpcp">
-    <span class="status-pill">Incoming package · GEM → CRM</span>
-    <h3>TPCP: GEM-based CRM parameterisation</h3>
-    <p>TPCP is a separate, general-purpose parameterisation package under
-    development. It will translate genome-scale metabolic models (GEMs) and
-    supporting biological or environmental information into parameters for
-    consumer-resource models (CRMs) used by DigiMicPy or DigiMic.jl.</p>
-    <p>Temperature-aware growth and metabolic responses are a key application,
-    not the package's only focus. Its wider scope includes resource uptake,
-    secretion and leakage, biomass production, maintenance, and medium
-    constraints. The package manual will live with its own source when the
-    repository is brought under DigiMicOrg.</p>
+  <article class="gateway-card gateway-card-wide parameterisation-card">
+    <span class="status-pill">Research workflow</span>
+    <h3>GEM-CRM</h3>
+    <p>Start from 16S data or preprocessed ASV tables and compare simulated and
+    observed genus abundances. The workflow documents its within-sample
+    calibration, leave-one-genus-out analysis and genome-only baseline.</p>
+    <a href="https://github.com/DigiMicOrg/GEM-CRM">Setup, source and evaluation <span aria-hidden="true">↗</span></a>
   </article>
 </div>
+
+<h3 id="tpcp">Parameterisation development</h3>
+
+TPCP is parameterisation research, including temperature-aware traits. A
+reusable GEM library is also under discussion, with its interface and
+relationship to TPCP still to be agreed.
+[Package boundary proposal](https://github.com/DigiMicOrg/DigiMicOrg.github.io/issues/14).
 
 The [documentation ownership policy]({{ '/documentation/' | relative_url }})
 defines the boundary between this platform and package-owned implementation
