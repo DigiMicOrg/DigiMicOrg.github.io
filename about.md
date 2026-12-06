@@ -98,3 +98,12 @@ Contributions can take the form of code, independently developed extensions,
 examples, datasets, or feature requests motivated by concrete research
 questions. The project will keep implemented capabilities and research
 directions clearly distinguished as the framework develops.
+
+## About the DigiMic mark
+
+The open ring represents a microbial community exchanging matter and signals
+with its surroundings. The arrows show inputs and outputs. The three
+microbes represent diversity within the community, and the smaller shapes
+represent metabolites and signals exchanged within it.
+
+[Approved SVG]({{ '/assets/figures/identity/digimic-logo.svg' | relative_url }})

@@ -34,6 +34,16 @@ input:focus-visible {
   letter-spacing: -.02em;
 }
 
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.site-title img {
+  flex-shrink: 0;
+}
+
 .page-content {
   padding-top: 0;
 }

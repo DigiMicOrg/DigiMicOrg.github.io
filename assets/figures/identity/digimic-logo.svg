@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 479.18213 479.13834"
+   width="479.18213"
+   height="479.13834"
+   role="img"
+   aria-labelledby="digimic-logo-title digimic-logo-desc"
+   version="1.1"
+   id="svg7"
+   sodipodi:docname="gemini-svg.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs7" />
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.95176573"
+     inkscape:cx="117.67602"
+     inkscape:cy="221.16787"
+     inkscape:window-width="1536"
+     inkscape:window-height="923"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg7" />
+  <title
+     id="digimic-logo-title">DigiMic Logo — Open Microbial Community</title>
+  <desc
+     id="digimic-logo-desc">An open circular ring with symmetric directional input and output arrowheads enclosing three equidistantly spaced microbes (deep indigo, forest green, and warm ochre) and three equidistantly spaced geometric metabolites (circle, hexagon, and diamond).</desc>
+  <g
+     id="open-system-boundary"
+     fill="none"
+     stroke="#0d2238"
+     stroke-width="13"
+     stroke-linecap="round"
+     transform="matrix(1.0767973,0,0,1.0767973,-29.608264,-29.630163)">
+    <path
+       d="M 56.69,346.38 A 216,216 0 0 1 378.48,76.37"
+       id="path1" />
+    <path
+       d="M 443.31,153.62 A 216,216 0 0 1 121.52,423.63"
+       id="path2" />
+  </g>
+  <g
+     id="flow-arrowheads"
+     fill="#0d2238"
+     transform="matrix(-1.0767973,0,0,-1.0767973,528.17273,485.68195)">
+    <polygon
+       points="452.23,116.86 416.24,73.96 396.69,126.91 "
+       id="polygon2"
+       transform="translate(18.573598,-18.573598)" />
+    <polygon
+       points="119.76,393.94 65.77,404.6 83.76,351.04 "
+       id="polygon3" />
+  </g>
+  <g
+     id="metabolites"
+     fill="#0d2238"
+     transform="translate(-10.408931,-10.43083)">
+    <circle
+       cx="233.33"
+       cy="155.46001"
+       r="16.5"
+       id="circle3" />
+    <polygon
+       points="165.15,323.02 161.01,307.57 172.32,296.26 187.77,300.4 191.91,315.85 180.6,327.16 "
+       id="polygon4" />
+    <rect
+       x="328.20999"
+       y="270.82999"
+       width="24"
+       height="24"
+       transform="rotate(56,340.21,282.83)"
+       id="rect4" />
+  </g>
+  <g
+     id="microbe-indigo"
+     transform="rotate(-42,367.33878,-379.62425)">
+    <rect
+       x="-35"
+       y="-77"
+       width="70"
+       height="154"
+       rx="35"
+       ry="35"
+       fill="#151a42"
+       id="rect5" />
+    <path
+       d="m 0,-76 c -11,-22 12,-40 -2,-62"
+       fill="none"
+       stroke="#151a42"
+       stroke-width="6.5"
+       stroke-linecap="round"
+       id="path5" />
+  </g>
+  <g
+     id="microbe-green"
+     transform="rotate(14,-724.70617,527.76512)">
+    <rect
+       x="-35"
+       y="-77"
+       width="70"
+       height="154"
+       rx="35"
+       ry="35"
+       fill="#4e6e58"
+       id="rect6" />
+    <path
+       d="m 0,76 c 11,22 -12,40 2,62"
+       fill="none"
+       stroke="#4e6e58"
+       stroke-width="6.5"
+       stroke-linecap="round"
+       id="path6" />
+  </g>
+  <g
+     id="microbe-ochre"
+     transform="rotate(68,-149.12308,385.58875)">
+    <rect
+       x="-35"
+       y="-77"
+       width="70"
+       height="154"
+       rx="35"
+       ry="35"
+       fill="#d8933c"
+       id="rect7" />
+    <path
+       d="m 0,-76 c 11,-22 -12,-40 2,-62"
+       fill="none"
+       stroke="#d8933c"
+       stroke-width="6.5"
+       stroke-linecap="round"
+       id="path7" />
+  </g>
+</svg>
